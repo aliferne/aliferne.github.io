@@ -10,12 +10,12 @@
   <rights>All rights reserved 2026, Ferne</rights>
   <subtitle>Die Melodie von Null und Eins</subtitle>
   <title>Ferne 的编程小屋</title>
-  <updated>2026-12-03T14:00:27.911Z</updated>
+  <updated>2026-12-05T02:57:19.142Z</updated>
   <entry>
     <author>
       <name>Ferne</name>
     </author>
-    <category term="杂谈" scheme="http://aliferne.github.io/categories/%E6%9D%82%E8%B0%88/"/>
+    <category term="随笔" scheme="http://aliferne.github.io/categories/%E9%9A%8F%E7%AC%94/"/>
     <category term="生活" scheme="http://aliferne.github.io/categories/%E7%94%9F%E6%B4%BB/"/>
     <category term="游戏" scheme="http://aliferne.github.io/categories/%E6%B8%B8%E6%88%8F/"/>
     <category term="解谜游戏" scheme="http://aliferne.github.io/tags/%E8%A7%A3%E8%B0%9C%E6%B8%B8%E6%88%8F/"/>
@@ -29,8 +29,8 @@
     <summary>
       <![CDATA[<h1 id="游戏榜单"><a href="#游戏榜单" class="headerlink" title="游戏榜单"></a>游戏榜单</h1><p>我玩过的游戏榜单(如果有写的话)可以在 <a href="/games/">此处</a> 查看, 这里主要是解谜类元素的游戏.</p>]]>
     </summary>
-    <title>游戏感想/杂谈(解谜类)</title>
-    <updated>2026-12-03T14:00:27.911Z</updated>
+    <title>游戏感想/随笔(解谜类)</title>
+    <updated>2026-12-05T02:57:19.142Z</updated>
   </entry>
   <entry>
     <author>
@@ -57,7 +57,7 @@
 </ul>]]>
     </summary>
     <title>为 Linux PC 自制指纹验证功能 (下)</title>
-    <updated>2026-11-24T09:33:51.065Z</updated>
+    <updated>2026-12-05T02:57:19.150Z</updated>
   </entry>
   <entry>
     <author>
@@ -83,7 +83,7 @@
 <p>本文分为主线和支线部分，主线主要是 PAM 模块的开发讲解、如何和 KDE 的 kscreenlocker 串起来、以及自己开发的 PAM 模块可能存在的一些安全问题，而支线我做了特别标记，这部分内容将向你们揭示 Linux-PAM 的部分原理、以及如何去定制一个 KDE 锁屏界面</p>]]>
     </summary>
     <title>为 Linux PC 自制指纹验证功能 (中)</title>
-    <updated>2026-11-19T07:53:07.867Z</updated>
+    <updated>2026-12-05T02:57:19.150Z</updated>
   </entry>
   <entry>
     <author>
@@ -106,7 +106,7 @@
 <p>比如下面这首 “Гипербореи” 的插入方式:</p>]]>
     </summary>
     <title>Hexo 使用 iframe 添加音视频</title>
-    <updated>2026-11-14T09:22:31.124Z</updated>
+    <updated>2026-12-05T02:57:19.146Z</updated>
   </entry>
   <entry>
     <author>
@@ -134,7 +134,7 @@
 <p>下面是指纹模块解锁电脑的演示视频：</p>]]>
     </summary>
     <title>为 Linux PC 自制指纹验证功能 (上)</title>
-    <updated>2026-11-18T16:06:49.640Z</updated>
+    <updated>2026-12-05T02:57:19.146Z</updated>
   </entry>
   <entry>
     <author>
@@ -152,7 +152,7 @@
       <![CDATA[<p>立冬过去已经三天了，冬季来临，自然是要吃上一次热腾腾的火锅。从宿舍到食堂，一路小跑，哆哆嗦嗦的，进到室内，哈一口热气在手上，渗出些些水汽，再捂住嘴巴，暖暖脸，猫着身子慢悠悠走到火锅桌。</p>]]>
     </summary>
     <title>冬日暖胃——自选火锅再体验</title>
-    <updated>2026-11-10T13:14:17.640Z</updated>
+    <updated>2026-12-05T02:57:19.150Z</updated>
   </entry>
   <entry>
     <author>
@@ -175,7 +175,7 @@
     <title>
       <![CDATA[Gitea & Caddy 的简易配置指南]]>
     </title>
-    <updated>2026-11-09T03:31:25.189Z</updated>
+    <updated>2026-12-05T02:57:19.146Z</updated>
   </entry>
   <entry>
     <author>
@@ -195,7 +195,7 @@
       <![CDATA[<p>让我们<a href="https://aliferne.github.io/2026/06/21/freertos-how-to-debug-stackovf-effectively/">书接上回</a>。</p>]]>
     </summary>
     <title>FreeRTOS 的上下文切换与栈溢出 —— 从 PendSV 到 HardFault 的调试全流程</title>
-    <updated>2026-11-09T03:31:25.189Z</updated>
+    <updated>2026-12-05T02:57:19.142Z</updated>
   </entry>
   <entry>
     <author>
@@ -226,7 +226,7 @@
 <p>本文的下篇同时可视为对之前 <a href="https://aliferne.github.io/2026/02/17/build-up-zig-dev-env-on-stm32g431/">STM32 搭建 Zig 开发环境</a> 理论部分的详细补充。</p>]]>
     </summary>
     <title>如何在 FreeRTOS 中高效调试栈溢出错误</title>
-    <updated>2026-11-09T03:31:25.189Z</updated>
+    <updated>2026-12-05T02:57:19.142Z</updated>
   </entry>
   <entry>
     <author>
@@ -249,7 +249,7 @@
 <p>温馨提示：<br>本文十分硬核，并非只有常规的配置环境步骤，<br>还包含对 Cortex M4 底层架构的深入剖析，<br>带你一步步调试 <code>HardFault</code>，<br>如果你是小白，可能需要一定的理解时间。</p>]]>
     </summary>
     <title>[STM32] STM32G431 搭建 Zig 开发环境</title>
-    <updated>2026-11-10T13:12:07.446Z</updated>
+    <updated>2026-12-05T02:57:19.142Z</updated>
   </entry>
   <entry>
     <author>
@@ -269,7 +269,7 @@
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">yay -S nvidia-inst</span><br><span class="line">nvidia-inst</span><br></pre></td></tr></table></figure>]]>
     </summary>
     <title>EndeavourOS 上英伟达显卡配置流程</title>
-    <updated>2026-11-09T03:31:25.193Z</updated>
+    <updated>2026-12-05T02:57:19.146Z</updated>
   </entry>
   <entry>
     <author>
@@ -291,7 +291,7 @@
 <p>下面主要还是理论的部分，实操的话可能到时候会截图 po 在这里，但也可能只是仙人指路告诉你是视频哪里哪里。</p>]]>
     </summary>
     <title>四层板学习记录</title>
-    <updated>2026-11-15T08:59:43.867Z</updated>
+    <updated>2026-12-05T02:57:19.142Z</updated>
   </entry>
   <entry>
     <author>
@@ -320,7 +320,7 @@
 <p>希望各位能够多多支持国产芯片，WCH的SDK和ST的标准库大差不差，如果你学过标准库，那很快就能上手。</p>]]>
     </summary>
     <title>【WCH】在沁恒微电子申请的板卡初体验及Vscode+EIDE环境的搭建方案</title>
-    <updated>2026-11-15T09:06:47.167Z</updated>
+    <updated>2026-12-05T02:57:19.154Z</updated>
   </entry>
   <entry>
     <author>
@@ -352,7 +352,7 @@
 </ul>]]>
     </summary>
     <title>【STM32】当环形队列遇上串口通信</title>
-    <updated>2026-11-15T08:57:46.441Z</updated>
+    <updated>2026-12-05T02:57:19.150Z</updated>
   </entry>
   <entry>
     <author>
@@ -375,7 +375,7 @@
 </ul>]]>
     </summary>
     <title>动态链接与静态链接二三事</title>
-    <updated>2026-11-14T16:03:23.384Z</updated>
+    <updated>2026-12-05T02:57:19.150Z</updated>
   </entry>
   <entry>
     <author>
@@ -396,7 +396,7 @@
 <li><a href="/code/a-simple-c-test-framework/test_template.c.in">test_temp]]>
     </summary>
     <title>一个简易的 C 语言测试框架</title>
-    <updated>2026-11-21T16:20:54.869Z</updated>
+    <updated>2026-12-05T02:57:19.138Z</updated>
   </entry>
   <entry>
     <author>
@@ -414,13 +414,13 @@
       <![CDATA[<p>看了 Tsoding 为 C3 编译器加的新功能的视频后有感，把自己的实验代码贴出来，非常有意思的柔性数组使用技巧</p>]]>
     </summary>
     <title>C 语言的柔性数组 Hacking Methods</title>
-    <updated>2026-11-17T12:36:44.497Z</updated>
+    <updated>2026-12-05T02:57:19.138Z</updated>
   </entry>
   <entry>
     <author>
       <name>Ferne</name>
     </author>
-    <category term="杂谈" scheme="http://aliferne.github.io/categories/%E6%9D%82%E8%B0%88/"/>
+    <category term="随笔" scheme="http://aliferne.github.io/categories/%E9%9A%8F%E7%AC%94/"/>
     <content>
       <![CDATA[<p>代码编织梦想，文章记录生活</p><p>Gedicht und Ferne.</p>]]>
     </content>
@@ -432,6 +432,6 @@
 <p>Gedicht und Ferne.</p>]]>
     </summary>
     <title>Hello World</title>
-    <updated>2026-11-17T12:34:50.249Z</updated>
+    <updated>2026-12-05T02:57:19.146Z</updated>
   </entry>
 </feed>
