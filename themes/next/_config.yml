@@ -107,20 +107,19 @@ menu:
   about: /aboutme/ || fa fa-user
   tags: /tags/ || fa fa-tags
   categories: /categories/ || fa fa-layer-group
-  # archives: /archives/ || fa fa-archive
+  archives: /archives/ || fa fa-archive
   # schedule: /schedule/ || fa fa-calendar
   # sitemap: /sitemap.xml || fa fa-sitemap
   # commonweal: /404/ || fa fa-heartbeat
   #
   # please check https://theme-next.js.org/docs/theme-settings/#configuring-menu-items
   # for infos of subpages
-  更多:
+  more:
     default: /more/ || fa fa-list-ul
-    archives: ../archives/ || fa fa-archive
     schedule: ../schedule/ || fa fa-calendar
     links: ../links/ || fa fa-link
     music: ../music/ || fa fa-music
-    #images: ../images/ || fa fa-images
+    painting: ../painting || fa fa-paintbrush
     games: ../games/ || fa fa-gamepad
     code: ../code/ || fa fa-code
 
