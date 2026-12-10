@@ -119,7 +119,7 @@ menu:
     schedule: ../schedule/ || fa fa-calendar
     links: ../links/ || fa fa-link
     music: ../music/ || fa fa-music
-    painting: ../painting || fa fa-paintbrush
+    painting: ../paintings || fa fa-paintbrush
     games: ../games/ || fa fa-gamepad
     code: ../code/ || fa fa-code
 
