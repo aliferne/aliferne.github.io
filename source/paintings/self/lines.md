@@ -8,3 +8,5 @@ title: 线条相关练习
 # KK 幼儿园
 
 - [Day 1](/images/paintings/self/lines/lines_day1_kk.png)
+- [Day 2](/images/paintings/self/lines/lines_day2_kk.png)
+
