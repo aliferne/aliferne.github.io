@@ -12,6 +12,7 @@ date: 2025-12-31 00:00:00
 现阶段维护(过)的项目:
 
 - [Kazumi][Kazumi]
+- [LocalSend][LocalSend]: PR(#3978) 目前还没被合并, 感觉要排好久了...
 - [Flutter 中文文档][flutter.cn]
 
 个人娱乐编程项目:
@@ -23,6 +24,7 @@ date: 2025-12-31 00:00:00
 ---
 
 [Kazumi]: https://github.com/Predidit/Kazumi
+[LocalSend]: https://github.com/localsend/localsend
 [flutter.cn]: https://github.com/cfug/flutter.cn
 [fp-zw111-unlocker]: https://github.com/aliferne/fp-zw111-unlocker
 [STM32G431-Zig-Framework]: https://github.com/aliferne/STM32G431-Zig-Framework
