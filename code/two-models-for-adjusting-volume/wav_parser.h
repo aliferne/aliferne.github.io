@@ -10,7 +10,7 @@
 
 /*
  * @author: Ferne (github.com@aliferne)
- * @date:   2026-12-25(last update time)
+ * @date:   2026-12-28(last update time)
  *
  * usage: 
  *  ```c
@@ -306,13 +306,6 @@ size_t wav_read_stream(wav_t *w, uint8_t *buf, uint32_t bytes_to_read) {
     return n;
 }
 
-static int16_t clamp16(int32_t v)
-{
-    if (v > 32767) v = 32767;
-    else if (v < -32768) v = -32768;
-    return (int16_t)v;
-}
-
 /*
  * for a 16-bit depth PCM raw data:
  * dBFS = 20 * lg (signal / 0xFFFF)
@@ -338,8 +331,10 @@ static int16_t clamp16(int32_t v)
  */
 void change_vol(uint8_t *buf, size_t n, float volume)
 {
-    float dB = (1.0f - (volume) / 100.0f) * (-96.0f);
+    float k  = (1.0f - (volume) / 100.0f);
+    float dB = k * (-96.0f);
     float gain = powf(10, dB / 20);
+    //float gain = k;
     size_t samples = n / 2;
 
     for (size_t i = 0; i < samples; i++) {
@@ -347,11 +342,11 @@ void change_vol(uint8_t *buf, size_t n, float volume)
         size_t odd_idx = even_idx + 1;
 
         int16_t old_signal = (int16_t)(buf[even_idx]) | (buf[odd_idx] << 8);
-        int32_t new_signal = (int32_t)(old_signal * gain);
-        new_signal = clamp16(new_signal);
+        int16_t new_signal = old_signal * gain;
 
-        buf[even_idx] = new_signal & 0xFF;
-        buf[odd_idx] = (new_signal >> 8) & 0xFF;
+        buf[odd_idx]  = (new_signal >> 8) & 0xFF;
+        buf[even_idx] = (new_signal & 0xFF);
+        // WAV_LOG("old_signal: %x, new_signal: %x, dB: %.2f\n", old_signal, new_signal, dB);
     }
 }
 
@@ -392,12 +387,10 @@ static void test_parse_wav(const char *wav_file)
          read_count < 3 && wav_read_stream(&w, buf, w.block_align) != 0;
          read_count++) { 
         WAV_LOG("\n");
-        WAV_LOG("[DEBUG] The %lu read time:\n"
-                "  data_remaining: %lu\n"
-                "  buf: ",
+        WAV_LOG("[DEBUG] The %u read time:\n"
+                "  data_remaining: %u\n",
                 read_count,
-                w.data_remaining,
-                buf);
+                w.data_remaining);
         for (int i = 0; i < w.block_align; i++) {
             WAV_LOG("%x ", buf[i]);
         }
@@ -414,8 +407,6 @@ static void test_wav_play(const char *wav_file, float volume)
 
     uint8_t buf[w.block_align * 10];
     size_t n;
-    float i = 0;
-    bool use_add = false;
     while ((n = wav_read_stream(&w, buf, sizeof(buf))) > 0) {
         change_vol(buf, n, volume);
         fwrite(buf, sizeof(uint8_t), n, stdout);
@@ -443,7 +434,7 @@ int main(void)
 #endif // WAV_FILE
 
 #ifndef VOLUME
-    #define VOLUME 95
+    #define VOLUME 50
 #endif
 
 #if 0
