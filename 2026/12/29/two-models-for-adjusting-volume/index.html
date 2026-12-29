@@ -29,7 +29,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="http://aliferne.github.io/images/two-models-for-adjusting-volume/16bit-pcm-stereo-fmt.png">
 <meta property="article:published_time" content="2026-12-29T04:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-29T13:04:52.307Z">
+<meta property="article:modified_time" content="2026-12-29T13:28:37.060Z">
 <meta property="article:author" content="Ferne">
 <meta property="article:tag" content="audio programming">
 <meta property="article:tag" content="c">
@@ -278,7 +278,7 @@
         <i class="far fa-file-lines"></i>
       </span>
       <span class="post-meta-item-text">本文字数：</span>
-      <span>5.6k</span>
+      <span>5.7k</span>
     </span>
     <span class="post-meta-item" title="阅读时长">
       <span class="post-meta-item-icon">
@@ -387,7 +387,7 @@
 <p>这里其实有个很巧妙的点在于 <code>log(is-&gt;audio_volume / (double)SDL_MIX_MAXVOLUME) / log(10))</code>, 这段采用了对数换底公式, 按照常规设想这样的计算是没有意义的, 我直接 <code>log10</code> 就可以了, 然而 ffmpeg 这么做就说明肯定这样性能是更好的, 事实也确实如此, 测试代码为: <a href="/code/two-models-for-adjusting-volume/test_log.c">test-log.c</a></p>
 <p>可以发现第二种调节路径实际上和我的思路很接近, 不同的点在于我的调节是:</p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// function: change_vol</span></span><br><span class="line">    <span class="type">float</span> k  = (<span class="number">1.0f</span> - (volume) / <span class="number">100.0f</span>);</span><br><span class="line">    <span class="type">float</span> dB = k * (<span class="number">-96.0f</span>);</span><br><span class="line">    <span class="type">float</span> gain = powf(<span class="number">10</span>, dB / <span class="number">20</span>);</span><br></pre></td></tr></table></figure>
-<p>因此我这里的调节手感是很奇怪的, 原因在于我的 <code>volume</code> 实际上控制的是一个指数/对数的量, <strong>因此你在使用我的这个调节方法的时候会看到 <code>-DVOLUME=90</code> 时听起来却像是 ffplay 把音量参数设置成 50 的情况</strong> , 原因也就是我们之前推导的减少 9.6 dB (近似 10 dB), 响度是原来响度的一半.</p>
+<p>因此我这里的调节手感是很奇怪的, 原因在于我的 <code>volume</code> 实际上控制的是一个指数/对数的量, <strong>因此你在使用我的这个调节方法的时候会看到 <code>-DVOLUME=90</code> 时听起来却像是 ffplay 把音量参数设置成 30 ~ 40 的情况</strong>, 而部分片段则像是 <code>-volume 50</code> 的情况, 原因也就是我们之前推导的特定情况下减少 9.6 dB (近似 10 dB), 响度是原来响度的一半.</p>
 <p>ffplay 的调节则是针对 <code>volume</code> 这个参数, 而不是直接修改 PCM 数据, 因此每次音频信号的降幅依然是线性的, 而不是指数的, 就不会有我这个奇怪手感的问题了.</p>
 <h1 id="总结"><a class="markdownIt-Anchor" href="#总结"></a> 总结</h1>
 <p>最后做个小总结, 改变音量可以有两种方法: 一种是改变音频信号的振幅, 一种是改变人耳感知的响度.</p>
